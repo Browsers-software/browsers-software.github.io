@@ -83,7 +83,7 @@
     },
     windows: {
       platform: "windows",
-      downloadUrl: "https://github.com/Browsers-software/browsers/releases/latest/download/Browsers_windows.zip",
+      downloadUrl: "https://apps.microsoft.com/detail/9NRWXSFFB38X?referrer=appbadge&mode=full",
       icon: "fa-windows",
       downloadLabel: "Download for Windows",
       downloadLabelShort: "Windows",
@@ -165,6 +165,26 @@
             <div>
               Alternatively install via Homebrew and keep the app updated:
               <code>brew install --cask browsers-software/tap/browsers<i class="fa-solid fa-copy" style="cursor:pointer" title="Copy" onclick="copyToClipboard(this)"></i></code>
+            </div>
+            `;
+        let alternativeInstructionsElement = convertStringToHTML(alternativeHtmlString);
+        containerElement.appendChild(alternativeInstructionsElement);
+      } else if (supportedDownload.platform === "windows") {
+        downloadElement.querySelector(".hero-download-btn").outerHTML =
+            `<a href="${supportedDownload.downloadUrl}" target="_blank" rel="noopener noreferrer"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get it from Microsoft"/></a>`;
+        let alternativeHtmlString =
+            `
+            <div>
+              Or install from the command line with winget:
+              <code>winget install 9NRWXSFFB38X --source msstore<i class="fa-solid fa-copy" style="cursor:pointer" title="Copy" onclick="copyToClipboard(this)"></i></code>
+            </div>
+            <div>
+              <div>Alternatively download the zip:</div>
+              <a class="download-btn" download target="_blank" rel="noopener"
+                 href="https://github.com/Browsers-software/browsers/releases/latest/download/Browsers_windows.zip">
+                  <i class="fa-brands fa-windows"></i>
+                  Browsers_windows.zip
+              </a>
             </div>
             `;
         let alternativeInstructionsElement = convertStringToHTML(alternativeHtmlString);

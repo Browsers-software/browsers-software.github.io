@@ -43,7 +43,12 @@ Download for your platform
     - [**browsers.aarch64.rpm**](https://github.com/Browsers-software/browsers/releases/latest/download/browsers.aarch64.rpm) (arm64)
     - [**browsers.armhfp.rpm**](https://github.com/Browsers-software/browsers/releases/latest/download/browsers.armhfp.rpm) (armv7l)
   - Universal - [**browsers_linux.tar.gz**](https://github.com/Browsers-software/browsers/releases/latest/download/browsers_linux.tar.gz) (x86_64, arm64 and armv7l)
-- Windows - [**Browsers_windows.zip**](https://github.com/Browsers-software/browsers/releases/latest/download/Browsers_windows.zip) (x86_64 and arm64)
+- Windows
+  - To stay up with latest releases, install via [**Microsoft Store**](https://apps.microsoft.com/store/detail/9NRWXSFFB38X?cid=DevShareMTwPCS), or with winget:
+
+        winget install 9NRWXSFFB38X --source msstore
+
+  - [**Browsers_windows.zip**](https://github.com/Browsers-software/browsers/releases/latest/download/Browsers_windows.zip) (x86_64 and arm64)
 
 On macOS the app will prompt to set it as default browser on launch which you would need to allow.
 On Windows and Linux, just set Browsers as default browser through common system settings.
