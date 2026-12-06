@@ -16,6 +16,43 @@
     --secondary-text-color: #303030;
     /* Highlight text color of table of content */
     --toc-highlight-text-color: #d46e13;
+    /* Download buttons follow the palette (and so flip in dark mode) */
+    --button-color: var(--primary-text-color);
+    --button-text-color: var(--primary-color);
+    /* Main download button */
+    --hero-button-color: var(--button-color);
+    --hero-button-text-color: var(--button-text-color);
+    /* Install command blocks */
+    --command-color: var(--button-color);
+    --command-text-color: var(--button-text-color);
+  }
+
+  /* Same values as the juice theme's dark mode */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --primary-color: #382929;
+      --primary-text-color: #d7d7d7;
+      --primary-link-color: #9b9b9b;
+      --secondary-color: #282828;
+      --secondary-text-color: #f2f2f2;
+      --toc-highlight-text-color: #f2f2f2;
+      /* muted gold, so it stands out on the dark background without glaring */
+      --hero-button-color: #C9A94A;
+      --hero-button-text-color: var(--primary-color);
+      --command-color: #121212;
+      --command-text-color: white;
+    }
+
+    /* the logo icon is black, and these lines have no color of their own */
+    .logo img {
+      filter: invert(1);
+    }
+
+    .download-subtitle,
+    .download-alt,
+    .download-more {
+      color: var(--secondary-text-color);
+    }
   }
 
   .hero-download-btn {
@@ -24,8 +61,8 @@
     margin-right: 10px;
     border-radius: 3px;
     padding: 10px;
-    background-color: #543631;
-    color: #FED43F;
+    background-color: var(--hero-button-color);
+    color: var(--hero-button-text-color);
     line-height: 2em;
     font-size: 1.3em;
     font-weight: bold;
@@ -38,8 +75,8 @@
     margin-right: 10px;
     border-radius: 3px;
     padding: 5px;
-    background-color: #543631;
-    color: #FED43F;
+    background-color: var(--button-color);
+    color: var(--button-text-color);
     line-height: 1.5em;
     font-size: 1em;
     font-weight: bold;
