@@ -49,9 +49,10 @@
   }
 
   #download-container code {
-    display: inline-block;
+    /* block (not inline-block), so triple-click selects only the command and not the text before it */
+    display: block;
     max-width: 23rem;
-    margin: 3px;
+    margin: 3px auto;
     border: 1px solid black;
     padding: 3px;
     background-color: var(--command-color);
