@@ -15,6 +15,7 @@ theme = "juice"
 
 juice_logo_path = "logo.png"
 juice_logo_name = "Browsers"
+juice_exclude_menu = ["Privacy Policy"]
 juice_extra_menu = [
     { title = "Github", link = "https://github.com/Browsers-software/browsers"},
     { title = "Twitter", link = "https://twitter.com/BrowsersTweets"},
